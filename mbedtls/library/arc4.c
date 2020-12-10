@@ -1,14 +1,14 @@
 /*
  *  An implementation of the ARCFOUR algorithm
  *
- *  Copyright (C) 2006-2015, ARM Limited, All Rights Reserved
+ *  Copyright (c) 2006 [redacted]
  *  SPDX-License-Identifier: Apache-2.0
  *
  *  Licensed under the Apache License, Version 2.0 (the "License"); you may
  *  not use this file except in compliance with the License.
  *  You may obtain a copy of the License at
  *
- *  http://www.apache.org/licenses/LICENSE-2.0
+ *  [redacted-url]
  *
  *  Unless required by applicable law or agreed to in writing, software
  *  distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
@@ -16,12 +16,12 @@
  *  See the License for the specific language governing permissions and
  *  limitations under the License.
  *
- *  This file is part of mbed TLS (https://tls.mbed.org)
+ *  This file is part of mbed TLS ([redacted-url])
  */
 /*
  *  The ARCFOUR algorithm was publicly disclosed on 94/09.
  *
- *  http://groups.google.com/group/sci.crypt/msg/10a300c9d21afca0
+ *  [redacted-url]
  */
 
 #if !defined(MBEDTLS_CONFIG_FILE)
@@ -129,7 +129,7 @@ int mbedtls_arc4_crypt( mbedtls_arc4_context *ctx, size_t length, const unsigned
 /*
  * ARC4 tests vectors as posted by Eric Rescorla in sep. 1994:
  *
- * http://groups.google.com/group/comp.security.misc/msg/10a300c9d21afca0
+ * [redacted-url]
  */
 static const unsigned char arc4_test_key[3][8] =
 {

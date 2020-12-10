@@ -1,6 +1,6 @@
 /*
  * FreeRTOS Platform V1.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -61,7 +61,7 @@
 
 /**
  * @brief Memory allocation. This function should have the same signature
- * as [malloc](http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html).
+ * as [malloc]([redacted-url]).
  */
     #define IotThreads_Malloc    malloc
 #endif
@@ -70,7 +70,7 @@
 
 /**
  * @brief Free memory. This function should have the same signature as
- * [free](http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * [free]([redacted-url]).
  */
     #define IotThreads_Free    free
 #endif

@@ -1,6 +1,6 @@
 /*
  * FreeRTOS MQTT V2.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -86,56 +86,56 @@
 /**
  * @brief Allocate an #_mqttConnection_t. This function should have the same
  * signature as [malloc]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html).
+ * ([redacted-url]).
  */
     void * IotMqtt_MallocConnection( size_t size );
 
 /**
  * @brief Free an #_mqttConnection_t. This function should have the same
  * signature as [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
     void IotMqtt_FreeConnection( void * ptr );
 
 /**
  * @brief Allocate memory for an MQTT packet. This function should have the
  * same signature as [malloc]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html).
+ * ([redacted-url]).
  */
     #define IotMqtt_MallocMessage    Iot_MallocMessageBuffer
 
 /**
  * @brief Free an MQTT packet. This function should have the same signature
  * as [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
     #define IotMqtt_FreeMessage      Iot_FreeMessageBuffer
 
 /**
  * @brief Allocate an #_mqttOperation_t. This function should have the same
  * signature as [malloc]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html).
+ * ([redacted-url]).
  */
     void * IotMqtt_MallocOperation( size_t size );
 
 /**
  * @brief Free an #_mqttOperation_t. This function should have the same
  * signature as [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
     void IotMqtt_FreeOperation( void * ptr );
 
 /**
  * @brief Allocate an #_mqttSubscription_t. This function should have the
  * same signature as [malloc]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html).
+ * ([redacted-url]).
  */
     void * IotMqtt_MallocSubscription( size_t size );
 
 /**
  * @brief Free an #_mqttSubscription_t. This function should have the same
  * signature as [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
     void IotMqtt_FreeSubscription( void * ptr );
 #else /* if IOT_STATIC_MEMORY_ONLY == 1 */
@@ -209,7 +209,7 @@
  * Constants related to limits defined in AWS Service Limits.
  *
  * For details, see
- * https://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html
+ * [redacted-url]
  *
  * Used to validate parameters if when connecting to an AWS IoT MQTT server.
  */
@@ -224,7 +224,7 @@
  * packet.
  *
  * For details, see
- * http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/csprd02/mqtt-v3.1.1-csprd02.html#_Toc385349757
+ * [redacted-url]
  */
 #define MQTT_PACKET_TYPE_CONNECT                               ( ( uint8_t ) 0x10U ) /**< @brief CONNECT (client-to-server). */
 #define MQTT_PACKET_TYPE_CONNACK                               ( ( uint8_t ) 0x20U ) /**< @brief CONNACK (server-to-client). */

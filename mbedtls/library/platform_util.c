@@ -2,14 +2,14 @@
  * Common and shared functions used by multiple modules in the Mbed TLS
  * library.
  *
- *  Copyright (C) 2018, Arm Limited, All Rights Reserved
+ *  Copyright (c) 2018 [redacted]
  *  SPDX-License-Identifier: Apache-2.0
  *
  *  Licensed under the Apache License, Version 2.0 (the "License"); you may
  *  not use this file except in compliance with the License.
  *  You may obtain a copy of the License at
  *
- *  http://www.apache.org/licenses/LICENSE-2.0
+ *  [redacted-url]
  *
  *  Unless required by applicable law or agreed to in writing, software
  *  distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
@@ -17,7 +17,7 @@
  *  See the License for the specific language governing permissions and
  *  limitations under the License.
  *
- *  This file is part of Mbed TLS (https://tls.mbed.org)
+ *  This file is part of Mbed TLS ([redacted-url])
  */
 
 /*
@@ -48,14 +48,14 @@
  * This implementation for mbedtls_platform_zeroize() was inspired from Colin
  * Percival's blog article at:
  *
- * http://www.daemonology.net/blog/2014-09-04-how-to-zero-a-buffer.html
+ * [redacted-url]
  *
  * It uses a volatile function pointer to the standard memset(). Because the
  * pointer is volatile the compiler expects it to change at
  * any time and will not optimize out the call that could potentially perform
  * other operations on the input buffer instead of just setting it to 0.
  * Nevertheless, as pointed out by davidtgoldblatt on Hacker News
- * (refer to http://www.daemonology.net/blog/2014-09-05-erratum.html for
+ * (refer to [redacted-url] for
  * details), optimizations of the following form are still possible:
  *
  * if( memset_func != memset )

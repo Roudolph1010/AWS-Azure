@@ -1,6 +1,6 @@
 /*
  * FreeRTOS Shadow V2.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -51,7 +51,7 @@ typedef void * ShadowClientHandle_t;
  * Refer to jsmn.h for jsmn errors.
  *
  * Refer to
- * http://docs.aws.amazon.com/iot/latest/developerguide/thing-shadow-error-messages.html
+ * [redacted-url]
  * for Shadow service rejection reasons.
  */
 #define eShadowJSMNPart     ( -3 )

@@ -4,7 +4,7 @@
  */
 
 /*
- * Copyright (c) 2019 Tilen MAJERLE
+ * Copyright (c) 2019 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person
  * obtaining a copy of this software and associated documentation
@@ -28,7 +28,6 @@
  *
  * This file is part of GSM-AT library.
  *
- * Author:          Tilen MAJERLE <tilen@majerle.eu>
  * Version:         v0.6.0
  */
 #ifndef GSM_HDR_APP_MQTT_CLIENT_EVT_H

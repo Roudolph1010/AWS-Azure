@@ -1,6 +1,6 @@
 /*
  * FreeRTOS V202002.00
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 #ifndef AWS_CLIENT_CREDENTIAL_KEYS_H
@@ -48,8 +48,8 @@
  * @note This setting is required by JITR because the issuer is used by the AWS
  * IoT gateway for routing the device's initial request. (The device client
  * certificate must always be sent as well.) For more information about JITR, see:
- *  https://docs.aws.amazon.com/iot/latest/developerguide/jit-provisioning.html,
- *  https://aws.amazon.com/blogs/iot/just-in-time-registration-of-device-certificates-on-aws-iot/.
+ *  [redacted-url]
+ *  [redacted-url]
  *
  * If you're not using JITR, set below to NULL.
  *

@@ -25,7 +25,6 @@
 **     SPDX-License-Identifier: BSD-3-Clause
 **
 **     http:                 www.nxp.com
-**     mail:                 support@nxp.com
 **
 **     Revisions:
 **     - rev. 1.0 (2018-08-22)

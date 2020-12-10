@@ -5,7 +5,7 @@
  * @date     08. May 2019
  ******************************************************************************/
 /*
- * Copyright (c) 2009-2019 Arm Limited. All rights reserved.
+ * Copyright (c) 2009 [redacted]
  *
  * SPDX-License-Identifier: Apache-2.0
  *

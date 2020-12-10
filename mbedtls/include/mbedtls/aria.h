@@ -6,7 +6,7 @@
  *        The ARIA algorithm is a symmetric block cipher that can encrypt and
  *        decrypt information. It is defined by the Korean Agency for
  *        Technology and Standards (KATS) in <em>KS X 1213:2004</em> (in
- *        Korean, but see http://210.104.33.10/ARIA/index-e.html in English)
+ *        Korean, but see [redacted-url] in English)
  *        and also described by the IETF in <em>RFC 5794</em>.
  */
 /*  Copyright (C) 2006-2018, ARM Limited, All Rights Reserved
@@ -16,7 +16,7 @@
  *  not use this file except in compliance with the License.
  *  You may obtain a copy of the License at
  *
- *  http://www.apache.org/licenses/LICENSE-2.0
+ *  [redacted-url]
  *
  *  Unless required by applicable law or agreed to in writing, software
  *  distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
@@ -24,7 +24,7 @@
  *  See the License for the specific language governing permissions and
  *  limitations under the License.
  *
- *  This file is part of mbed TLS (https://tls.mbed.org)
+ *  This file is part of mbed TLS ([redacted-url])
  */
 
 #ifndef MBEDTLS_ARIA_H

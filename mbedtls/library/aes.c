@@ -1,14 +1,14 @@
 /*
  *  FIPS-197 compliant AES implementation
  *
- *  Copyright (C) 2006-2015, ARM Limited, All Rights Reserved
+ *  Copyright (c) 2006 [redacted]
  *  SPDX-License-Identifier: Apache-2.0
  *
  *  Licensed under the Apache License, Version 2.0 (the "License"); you may
  *  not use this file except in compliance with the License.
  *  You may obtain a copy of the License at
  *
- *  http://www.apache.org/licenses/LICENSE-2.0
+ *  [redacted-url]
  *
  *  Unless required by applicable law or agreed to in writing, software
  *  distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
@@ -16,13 +16,13 @@
  *  See the License for the specific language governing permissions and
  *  limitations under the License.
  *
- *  This file is part of mbed TLS (https://tls.mbed.org)
+ *  This file is part of mbed TLS ([redacted-url])
  */
 /*
  *  The AES block cipher was designed by Vincent Rijmen and Joan Daemen.
  *
- *  http://csrc.nist.gov/encryption/aes/rijndael/Rijndael.pdf
- *  http://csrc.nist.gov/publications/fips/fips197/fips-197.pdf
+ *  [redacted-url]
+ *  [redacted-url]
  */
 
 #if !defined(MBEDTLS_CONFIG_FILE)
@@ -1497,7 +1497,7 @@ int mbedtls_aes_crypt_ctr( mbedtls_aes_context *ctx,
 /*
  * AES test vectors from:
  *
- * http://csrc.nist.gov/archive/aes/rijndael/rijndael-vals.zip
+ * [redacted-url]
  */
 static const unsigned char aes_test_ecb_dec[3][16] =
 {
@@ -1545,7 +1545,7 @@ static const unsigned char aes_test_cbc_enc[3][16] =
 /*
  * AES-CFB128 test vectors from:
  *
- * http://csrc.nist.gov/publications/nistpubs/800-38a/sp800-38a.pdf
+ * [redacted-url]
  */
 static const unsigned char aes_test_cfb128_key[3][32] =
 {
@@ -1611,7 +1611,7 @@ static const unsigned char aes_test_cfb128_ct[3][64] =
 /*
  * AES-OFB test vectors from:
  *
- * https://csrc.nist.gov/publications/detail/sp/800-38a/final
+ * [redacted-url]
  */
 static const unsigned char aes_test_ofb_key[3][32] =
 {
@@ -1677,7 +1677,7 @@ static const unsigned char aes_test_ofb_ct[3][64] =
 /*
  * AES-CTR test vectors from:
  *
- * http://www.faqs.org/rfcs/rfc3686.html
+ * [redacted-url]
  */
 
 static const unsigned char aes_test_ctr_key[3][16] =
@@ -1741,8 +1741,8 @@ static const int aes_test_ctr_len[3] =
  * AES-XTS test vectors from:
  *
  * IEEE P1619/D16 Annex B
- * https://web.archive.org/web/20150629024421/http://grouper.ieee.org/groups/1619/email/pdf00086.pdf
- * (Archived from original at http://grouper.ieee.org/groups/1619/email/pdf00086.pdf)
+ * [redacted-url]
+ * (Archived from original at [redacted-url])
  */
 static const unsigned char aes_test_xts_key[][32] =
 {

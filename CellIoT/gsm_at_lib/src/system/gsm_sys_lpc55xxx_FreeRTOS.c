@@ -4,7 +4,7 @@
  */
 
 /*
- * Copyright (c) 2019 Tilen MAJERLE
+ * Copyright (c) 2019 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person
  * obtaining a copy of this software and associated documentation
@@ -26,7 +26,6 @@
  * FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
  * OTHER DEALINGS IN THE SOFTWARE.
  *
- * Author:          Tilen MAJERLE <tilen@majerle.eu>
  * Version:         v0.6.0
  */
 #include "gsm_sys.h"

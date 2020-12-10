@@ -1,6 +1,6 @@
 /*
  * FreeRTOS Shadow V2.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -405,7 +405,7 @@ AwsIotShadowError_t AwsIotShadow_TimedGet( IotMqttConnection_t mqttConnection,
  *
  * @attention All documents passed to this function must contain a `clientToken`.
  * The [client token]
- * (https://docs.aws.amazon.com/iot/latest/developerguide/device-shadow-document.html#client-token)
+ * ([redacted-url])
  * is a string used to distinguish between Shadow updates. They are limited to 64
  * characters; attempting to use a client token longer than 64 characters will
  * cause the Shadow update to fail. They must be unique at any given time, i.e.
@@ -637,7 +637,7 @@ AwsIotShadowError_t AwsIotShadow_Wait( AwsIotShadowOperation_t operation,
  * <i>delta document</i> and publishes it to the topic `update/delta`. Devices
  * with a subscription for this topic will receive the delta document and may act
  * based on the different `reported` and `desired` states. See [this page]
- * (https://docs.aws.amazon.com/iot/latest/developerguide/using-device-shadows.html#delta-state)
+ * ([redacted-url])
  * for more information about using delta documents.
  *
  * A <i>delta callback</i> may be invoked whenever a delta document is generated.

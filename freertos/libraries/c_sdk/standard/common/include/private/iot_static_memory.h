@@ -1,6 +1,6 @@
 /*
  * FreeRTOS Common V1.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -243,7 +243,7 @@
  * @brief Get an empty message buffer.
  *
  * This function is the analog of [malloc]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html)
+ * ([redacted-url])
  * for message buffers.
  *
  * @param[in] size Requested size for a message buffer.
@@ -260,7 +260,7 @@
  * @brief Free an in-use message buffer.
  *
  * This function is the analog of [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html)
+ * ([redacted-url])
  * for message buffers.
  *
  * @param[in] ptr Pointer to the message buffer to free.

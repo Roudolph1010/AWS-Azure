@@ -1,6 +1,6 @@
 /*
  * FreeRTOS MQTT V2.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -79,7 +79,7 @@ static bool _mqttSubscription_setUnsubscribe( const IotLink_t * pSubscriptionLin
  *
  * @param[in] pData The subscription to destroy. This parameter is of type
  * `void*` for compatibility with [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
 static void _mqttSubscription_tryDestroy( void * pData );
 
@@ -89,7 +89,7 @@ static void _mqttSubscription_tryDestroy( void * pData );
  *
  * @param[in] pData The operation data to destroy. This parameter is of type
  * `void*` for compatibility with [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
 static void _mqttOperation_tryDestroy( void * pData );
 

@@ -1,6 +1,6 @@
 /*
  * FreeRTOS Shadow V2.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -86,42 +86,42 @@
 /**
  * @brief Allocate a #_shadowOperation_t. This function should have the same
  * signature as [malloc]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html).
+ * ([redacted-url]).
  */
     void * AwsIotShadow_MallocOperation( size_t size );
 
 /**
  * @brief Free a #_shadowOperation_t. This function should have the same
  * signature as [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
     void AwsIotShadow_FreeOperation( void * ptr );
 
 /**
  * @brief Allocate a buffer for a short string, used for topic names or client
  * tokens. This function should have the same signature as [malloc]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html).
+ * ([redacted-url]).
  */
     #define AwsIotShadow_MallocString    Iot_MallocMessageBuffer
 
 /**
  * @brief Free a string. This function should have the same signature as
  * [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
     #define AwsIotShadow_FreeString      Iot_FreeMessageBuffer
 
 /**
  * @brief Allocate a #_shadowSubscription_t. This function should have the
  * same signature as [malloc]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html).
+ * ([redacted-url]).
  */
     void * AwsIotShadow_MallocSubscription( size_t size );
 
 /**
  * @brief Free a #_shadowSubscription_t. This function should have the same
  * signature as [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
     void AwsIotShadow_FreeSubscription( void * ptr );
 #else /* if IOT_STATIC_MEMORY_ONLY == 1 */
@@ -165,7 +165,7 @@
 
 /**
  * @brief The longest Thing Name accepted by the Shadow service, per the [AWS IoT
- * Service Limits](https://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html#limits_iot).
+ * Service Limits]([redacted-url]).
  */
 #define MAX_THING_NAME_LENGTH                    ( 128 )
 
@@ -186,7 +186,7 @@
 
 /**
  * @brief The common prefix of all Shadow MQTT topics, per the [AWS IoT Shadow
- * spec](https://docs.aws.amazon.com/iot/latest/developerguide/device-shadow-mqtt.html).
+ * spec]([redacted-url]).
  */
 #define SHADOW_TOPIC_PREFIX                      "$aws/things/"
 
@@ -470,7 +470,7 @@ AwsIotShadowError_t _AwsIotShadow_CreateOperation( _shadowOperation_t ** pNewOpe
  *
  * @param[in] pData The operation which completed. This parameter is of type
  * `void*` to match the signature of [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
 void _AwsIotShadow_DestroyOperation( void * pData );
 
@@ -567,7 +567,7 @@ void _AwsIotShadow_RemoveSubscription( _shadowSubscription_t * pSubscription,
  *
  * @param[in] pData The subscription object to destroy. This parameter is of type
  * `void*` to match the signature of [free]
- * (http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * ([redacted-url]).
  */
 void _AwsIotShadow_DestroySubscription( void * pData );
 

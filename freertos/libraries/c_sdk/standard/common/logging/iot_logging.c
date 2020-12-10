@@ -1,6 +1,6 @@
 /*
  * FreeRTOS Common V1.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -67,7 +67,7 @@
  * @brief Function the logging library uses to print a line.
  *
  * This function can be set by using a define. By default, the standard library
- * [puts](http://pubs.opengroup.org/onlinepubs/9699919799/functions/puts.html)
+ * [puts]([redacted-url])
  * function is used.
  */
 #ifndef IotLogging_Puts
@@ -84,7 +84,7 @@
 
 /**
  * @brief Allocate a new logging buffer. This function must have the same
- * signature as [malloc](http://pubs.opengroup.org/onlinepubs/9699919799/functions/malloc.html).
+ * signature as [malloc]([redacted-url]).
  */
     #ifndef IotLogging_Malloc
         #define IotLogging_Malloc    Iot_MallocMessageBuffer
@@ -92,7 +92,7 @@
 
 /**
  * @brief Free a logging buffer. This function must have the same signature
- * as [free](http://pubs.opengroup.org/onlinepubs/9699919799/functions/free.html).
+ * as [free]([redacted-url]).
  */
     #ifndef IotLogging_Free
         #define IotLogging_Free    Iot_FreeMessageBuffer

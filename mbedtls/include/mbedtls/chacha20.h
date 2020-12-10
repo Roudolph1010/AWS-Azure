@@ -5,11 +5,10 @@
  *
  *          ChaCha20 is a stream cipher that can encrypt and decrypt
  *          information. ChaCha was created by Daniel Bernstein as a variant of
- *          its Salsa cipher https://cr.yp.to/chacha/chacha-20080128.pdf
+ *          its Salsa cipher [redacted-url]
  *          ChaCha20 is the variant with 20 rounds, that was also standardized
  *          in RFC 7539.
  *
- * \author Daniel King <damaki.gh@gmail.com>
  */
 
 /*  Copyright (C) 2006-2018, Arm Limited (or its affiliates), All Rights Reserved.
@@ -19,7 +18,7 @@
  *  not use this file except in compliance with the License.
  *  You may obtain a copy of the License at
  *
- *  http://www.apache.org/licenses/LICENSE-2.0
+ *  [redacted-url]
  *
  *  Unless required by applicable law or agreed to in writing, software
  *  distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
@@ -27,7 +26,7 @@
  *  See the License for the specific language governing permissions and
  *  limitations under the License.
  *
- *  This file is part of Mbed TLS (https://tls.mbed.org)
+ *  This file is part of Mbed TLS ([redacted-url])
  */
 
 #ifndef MBEDTLS_CHACHA20_H

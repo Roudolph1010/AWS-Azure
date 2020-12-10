@@ -1,6 +1,6 @@
 /*
  * FreeRTOS PKCS #11 V1.0.3
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 #ifndef _AWS_PKCS11_H_
@@ -94,7 +94,7 @@
 
 /**
  * @brief Elliptic-curve object identifiers.
- * From https://tools.ietf.org/html/rfc6637#section-11.
+ * From [redacted-url]
  */
 #define pkcs11ELLIPTIC_CURVE_NISTP256        "1.2.840.10045.3.1.7"
 
@@ -165,7 +165,7 @@ typedef struct PKCS11_CertificateTemplate
  * @brief Initializes a PKCS #11 session.
  *
  * @return CKR_OK if successful.
- * Else, see <a href="https://tiny.amazon.com/wtscrttv">PKCS #11 specification</a>
+ * Else, see <a href="[redacted-url]">PKCS #11 specification</a>
  * for more information.
  */
 CK_RV xInitializePKCS11( void );

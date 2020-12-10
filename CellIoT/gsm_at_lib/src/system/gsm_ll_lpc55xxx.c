@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Tilen MAJERLE
+ * Copyright (c) 2019 [redacted]
  * Copyright 2020 NXP
  * All rights reserved.
  *
@@ -27,7 +27,6 @@
  *
  * This file is part of GSM-AT library.
  *
- * Author:          Tilen MAJERLE <tilen@majerle.eu>
  * Version:         v0.6.0
  */
 

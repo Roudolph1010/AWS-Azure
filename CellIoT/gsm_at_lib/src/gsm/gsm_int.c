@@ -4,7 +4,7 @@
  */
 
 /*
- * Copyright (c) 2019 Tilen MAJERLE
+ * Copyright (c) 2019 [redacted]
  * Copyright 2020 NXP
  *
  * Permission is hereby granted, free of charge, to any person
@@ -31,7 +31,6 @@
  *
  * This file is part of GSM-AT library.
  *
- * Author:          Tilen MAJERLE <tilen@majerle.eu>
  * Version:         v0.6.0
  */
 #include "gsm_private.h"

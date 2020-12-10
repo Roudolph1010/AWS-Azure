@@ -1,6 +1,6 @@
 /*
  * FreeRTOS Kernel V10.3.0
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://www.FreeRTOS.org
- * http://aws.amazon.com/freertos
+ * [redacted-url]
+ * [redacted-url]
  *
  * 1 tab == 4 spaces!
  */
@@ -302,7 +302,7 @@ typedef struct tskTaskControlBlock 			/* The old naming convention is used to pr
 		stubs. Be warned that (at the time of writing) the current newlib design
 		implements a system-wide malloc() that must be provided with locks.
 
-		See the third party link http://www.nadler.com/embedded/newlibAndFreeRTOS.html
+		See the third party link [redacted-url]
 		for additional information. */
 		struct	_reent xNewLib_reent;
 	#endif
@@ -997,7 +997,7 @@ UBaseType_t x;
 	#if ( configUSE_NEWLIB_REENTRANT == 1 )
 	{
 		/* Initialise this task's Newlib reent structure.
-		See the third party link http://www.nadler.com/embedded/newlibAndFreeRTOS.html
+		See the third party link [redacted-url]
 		for additional information. */
 		_REENT_INIT_PTR( ( &( pxNewTCB->xNewLib_reent ) ) );
 	}
@@ -1517,7 +1517,7 @@ static void prvAddNewTaskToReadyList( TCB_t *pxNewTCB )
 		separate interrupt safe API to ensure interrupt entry is as fast and as
 		simple as possible.  More information (albeit Cortex-M specific) is
 		provided on the following link:
-		https://www.freertos.org/RTOS-Cortex-M3-M4.html */
+		[redacted-url] */
 		portASSERT_IF_INTERRUPT_PRIORITY_INVALID();
 
 		uxSavedInterruptState = portSET_INTERRUPT_MASK_FROM_ISR();
@@ -1925,7 +1925,7 @@ static void prvAddNewTaskToReadyList( TCB_t *pxNewTCB )
 		separate interrupt safe API to ensure interrupt entry is as fast and as
 		simple as possible.  More information (albeit Cortex-M specific) is
 		provided on the following link:
-		https://www.freertos.org/RTOS-Cortex-M3-M4.html */
+		[redacted-url] */
 		portASSERT_IF_INTERRUPT_PRIORITY_INVALID();
 
 		uxSavedInterruptStatus = portSET_INTERRUPT_MASK_FROM_ISR();
@@ -2050,7 +2050,7 @@ BaseType_t xReturn;
 		{
 			/* Switch Newlib's _impure_ptr variable to point to the _reent
 			structure specific to the task that will run first.
-			See the third party link http://www.nadler.com/embedded/newlibAndFreeRTOS.html
+			See the third party link [redacted-url]
 			for additional information. */
 			_impure_ptr = &( pxCurrentTCB->xNewLib_reent );
 		}
@@ -2112,7 +2112,7 @@ void vTaskSuspendAll( void )
 	/* A critical section is not required as the variable is of type
 	BaseType_t.  Please read Richard Barry's reply in the following link to a
 	post in the FreeRTOS support forum before reporting this as a bug! -
-	http://goo.gl/wu4acr */
+	[redacted-url] */
 
 	/* portSOFRWARE_BARRIER() is only implemented for emulated/simulated ports that
 	do not otherwise exhibit real time behaviour. */
@@ -2334,7 +2334,7 @@ UBaseType_t uxSavedInterruptStatus;
 	system call	interrupt priority.  FreeRTOS maintains a separate interrupt
 	safe API to ensure interrupt entry is as fast and as simple as possible.
 	More information (albeit Cortex-M specific) is provided on the following
-	link: https://www.freertos.org/RTOS-Cortex-M3-M4.html */
+	link: [redacted-url] */
 	portASSERT_IF_INTERRUPT_PRIORITY_INVALID();
 
 	uxSavedInterruptStatus = portTICK_TYPE_SET_INTERRUPT_MASK_FROM_ISR();
@@ -3052,7 +3052,7 @@ void vTaskSwitchContext( void )
 		{
 			/* Switch Newlib's _impure_ptr variable to point to the _reent
 			structure specific to this task.
-			See the third party link http://www.nadler.com/embedded/newlibAndFreeRTOS.html
+			See the third party link [redacted-url]
 			for additional information. */
 			_impure_ptr = &( pxCurrentTCB->xNewLib_reent );
 		}
@@ -3893,7 +3893,7 @@ static void prvCheckTasksWaitingTermination( void )
 
 		/* Free up the memory allocated by the scheduler for the task.  It is up
 		to the task to free any memory allocated at the application level.
-		See the third party link http://www.nadler.com/embedded/newlibAndFreeRTOS.html
+		See the third party link [redacted-url]
 		for additional information. */
 		#if ( configUSE_NEWLIB_REENTRANT == 1 )
 		{
@@ -4918,7 +4918,7 @@ TickType_t uxReturn;
 		separate interrupt safe API to ensure interrupt entry is as fast and as
 		simple as possible.  More information (albeit Cortex-M specific) is
 		provided on the following link:
-		http://www.freertos.org/RTOS-Cortex-M3-M4.html */
+		[redacted-url] */
 		portASSERT_IF_INTERRUPT_PRIORITY_INVALID();
 
 		pxTCB = xTaskToNotify;
@@ -5046,7 +5046,7 @@ TickType_t uxReturn;
 		separate interrupt safe API to ensure interrupt entry is as fast and as
 		simple as possible.  More information (albeit Cortex-M specific) is
 		provided on the following link:
-		http://www.freertos.org/RTOS-Cortex-M3-M4.html */
+		[redacted-url] */
 		portASSERT_IF_INTERRUPT_PRIORITY_INVALID();
 
 		pxTCB = xTaskToNotify;

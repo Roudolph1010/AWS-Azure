@@ -1,6 +1,6 @@
 /*
  * FreeRTOS Common V1.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,15 +19,15 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 #ifndef __DEFAULT__ROOT__CERTIFICATES__H__
 #define __DEFAULT__ROOT__CERTIFICATES__H__
 
 /*
- * https://www.amazontrust.com/repository/AmazonRootCA1.pem
+ * [redacted-url]
  * RSA 2048-bit
  */
 static const char tlsATS1_ROOT_CERTIFICATE_PEM[] =
@@ -54,7 +54,7 @@ static const char tlsATS1_ROOT_CERTIFICATE_PEM[] =
 static const uint32_t tlsATS1_ROOT_CERTIFICATE_LENGTH = sizeof( tlsATS1_ROOT_CERTIFICATE_PEM );
 
 /*
- * https://www.amazontrust.com/repository/AmazonRootCA2.pem
+ * [redacted-url]
  * RSA 4096-bit
  */
 static const char tlsATS2_ROOT_CERTIFICATE_PEM[] =
@@ -92,7 +92,7 @@ static const char tlsATS2_ROOT_CERTIFICATE_PEM[] =
 static const uint32_t tlsATS2_ROOT_CERTIFICATE_LENGTH = sizeof( tlsATS2_ROOT_CERTIFICATE_PEM );
 
 /*
- * https://www.amazontrust.com/repository/AmazonRootCA3.pem
+ * [redacted-url]
  * EC 256-bit
  */
 static const char tlsATS3_ROOT_CERTIFICATE_PEM[] =
@@ -111,7 +111,7 @@ static const char tlsATS3_ROOT_CERTIFICATE_PEM[] =
 static const uint32_t tlsATS3_ROOT_CERTIFICATE_LENGTH = sizeof( tlsATS3_ROOT_CERTIFICATE_PEM );
 
 /*
- * https://www.amazontrust.com/repository/AmazonRootCA4.pem
+ * [redacted-url]
  * EC 384-bit
  */
 static const char tlsATS4_ROOT_CERTIFICATE_PEM[] =

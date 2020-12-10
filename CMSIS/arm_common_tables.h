@@ -9,7 +9,7 @@
  * Target Processor: Cortex-M cores
  * -------------------------------------------------------------------- */
 /*
- * Copyright (C) 2010-2017 ARM Limited or its affiliates. All rights reserved.
+ * Copyright (c) 2010 [redacted]
  *
  * SPDX-License-Identifier: Apache-2.0
  *

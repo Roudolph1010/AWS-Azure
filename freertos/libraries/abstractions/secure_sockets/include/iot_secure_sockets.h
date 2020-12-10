@@ -1,6 +1,6 @@
 /*
  * FreeRTOS Secure Sockets V1.1.9
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -60,7 +60,7 @@
  * @brief The socket handle data type.
  *
  * For detail of socket, refer to [Network Sockets]
- * (https://www.freertos.org/FreeRTOS-Plus/FreeRTOS_Plus_TCP/socket.html)
+ * ([redacted-url])
  *
  * Data contained by the Socket_t type is port specific.
  */
@@ -223,11 +223,11 @@ lib_initDECLARE_LIB_INIT( SOCKETS_Init );
  * @brief Creates a TCP socket.
  *
  * See the [FreeRTOS+TCP networking tutorial]
- * (https://freertos.org/FreeRTOS-Plus/FreeRTOS_Plus_TCP/TCP_Networking_Tutorial.html)
+ * ([redacted-url])
  * for more information on TCP sockets.
  *
  * See the [Berkeley Sockets API]
- * (https://en.wikipedia.org/wiki/Berkeley_sockets#Socket_API_functions)
+ * ([redacted-url])
  * in wikipedia
  *
  * @sa SOCKETS_Close()
@@ -269,7 +269,7 @@ Socket_t SOCKETS_Socket( int32_t lDomain,
  * SOCKETS_SetSockOpt(), SOCKETS_Shutdown(), SOCKETS_Close().
  *
  * See the [Berkeley Sockets API]
- * (https://en.wikipedia.org/wiki/Berkeley_sockets#Socket_API_functions)
+ * ([redacted-url])
  * in wikipedia
  *
  * @param[in] xSocket The handle of the socket to be connected.
@@ -294,7 +294,7 @@ int32_t SOCKETS_Connect( Socket_t xSocket,
  * and connected to a remote socket using SOCKETS_Connect().
  *
  * See the [Berkeley Sockets API]
- * (https://en.wikipedia.org/wiki/Berkeley_sockets#Socket_API_functions)
+ * ([redacted-url])
  * in wikipedia
  *
  * @param[in] xSocket The handle of the socket from which data is being received.
@@ -324,7 +324,7 @@ int32_t SOCKETS_Recv( Socket_t xSocket,
  * connected to a remote socket using SOCKETS_Connect().
  *
  * See the [Berkeley Sockets API]
- * (https://en.wikipedia.org/wiki/Berkeley_sockets#Socket_API_functions)
+ * ([redacted-url])
  * in wikipedia
  *
  * @param[in] xSocket The handle of the sending socket.
@@ -350,7 +350,7 @@ int32_t SOCKETS_Send( Socket_t xSocket,
  * shut down before it can be closed.
  *
  * See the [Berkeley Sockets API]
- * (https://en.wikipedia.org/wiki/Berkeley_sockets#Socket_API_functions)
+ * ([redacted-url])
  * in wikipedia
  *
  * \warning SOCKETS_Shutdown() is not safe to be called on the same socket
@@ -376,7 +376,7 @@ int32_t SOCKETS_Shutdown( Socket_t xSocket,
  * A socket should be shutdown gracefully before it is closed, and cannot be used after it has been closed.
  *
  * See the [Berkeley Sockets API]
- * (https://en.wikipedia.org/wiki/Berkeley_sockets#Socket_API_functions)
+ * ([redacted-url])
  * in wikipedia
  *
  * \warning SOCKETS_Close() is not safe to be called on the same socket
@@ -402,7 +402,7 @@ int32_t SOCKETS_Close( Socket_t xSocket );
  * @brief Manipulates the options for the socket.
  *
  * See the [Berkeley Sockets API]
- * (https://en.wikipedia.org/wiki/Berkeley_sockets#Socket_API_functions)
+ * ([redacted-url])
  * in wikipedia
  *
  * @param[in] xSocket The handle of the socket to set the option for.
@@ -489,7 +489,7 @@ int32_t SOCKETS_SetSockOpt( Socket_t xSocket,
  * @brief Resolve a host name using Domain Name Service.
  *
  * See the [Berkeley Sockets API]
- * (https://en.wikipedia.org/wiki/Berkeley_sockets#Socket_API_functions)
+ * ([redacted-url])
  * in wikipedia
  *
  * @param[in] pcHostName The host name to resolve.

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2016, Freescale Semiconductor, Inc.
+ * Copyright (c) 2016 [redacted]
  * Copyright 2016-2017, 2020 NXP
  * All rights reserved.
  *

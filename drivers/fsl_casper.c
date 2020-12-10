@@ -389,7 +389,7 @@ void Jac_add_affine(
 void Jac_double(uint32_t *X3, uint32_t *Y3, uint32_t *Z3, uint32_t *X1, uint32_t *Y1, uint32_t *Z1);
 
 /* Constant time elliptic curve scalar multiplication.
- * Source: https://eprint.iacr.org/2014/130.pdf
+ * Source: [redacted-url]
  * when using w = 4.
  * Computes (X3 : Y3 : Z3) = k * (X1, Y1) \in E(F_p)
  * p is the prime used to define the finite field F_p
@@ -1822,7 +1822,7 @@ void Jac_double(uint32_t *X3, uint32_t *Y3, uint32_t *Z3, uint32_t *X1, uint32_t
 }
 
 /* Recoding for a signed fixed window.
- * Source: https://eprint.iacr.org/2014/130.pdf, Algorithm 6
+ * Source: [redacted-url] Algorithm 6
  * Recode the n-bit integer k into ciel(log2(n)/(w-1)) digits
  * where each digit is in
  * { +/- 1, +/- 3, ..., +/- 2^(w-1)-1 }
@@ -1899,7 +1899,7 @@ static uint8_t int8abs(int8_t v)
 }
 
 /* Constant time elliptic curve scalar multiplication.
- * Source: https://eprint.iacr.org/2014/130.pdf
+ * Source: [redacted-url]
  * when using w = 4.
  * Computes (X3 : Y3 : Z3) = k * (X1, Y1) \in E(F_p)
  * p is the prime used to define the finite field F_p

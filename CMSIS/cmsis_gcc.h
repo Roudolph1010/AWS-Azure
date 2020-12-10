@@ -5,7 +5,7 @@
  * @date     08. May 2019
  ******************************************************************************/
 /*
- * Copyright (c) 2009-2019 Arm Limited. All rights reserved.
+ * Copyright (c) 2009 [redacted]
  *
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -837,7 +837,7 @@ __STATIC_FORCEINLINE uint32_t __get_FPSCR(void)
 #if __has_builtin(__builtin_arm_get_fpscr) 
 // Re-enable using built-in when GCC has been fixed
 // || (__GNUC__ > 7) || (__GNUC__ == 7 && __GNUC_MINOR__ >= 2)
-  /* see https://gcc.gnu.org/ml/gcc-patches/2017-04/msg00443.html */
+  /* see [redacted-url] */
   return __builtin_arm_get_fpscr();
 #else
   uint32_t result;
@@ -863,7 +863,7 @@ __STATIC_FORCEINLINE void __set_FPSCR(uint32_t fpscr)
 #if __has_builtin(__builtin_arm_set_fpscr)
 // Re-enable using built-in when GCC has been fixed
 // || (__GNUC__ > 7) || (__GNUC__ == 7 && __GNUC_MINOR__ >= 2)
-  /* see https://gcc.gnu.org/ml/gcc-patches/2017-04/msg00443.html */
+  /* see [redacted-url] */
   __builtin_arm_set_fpscr(fpscr);
 #else
   __ASM volatile ("VMSR fpscr, %0" : : "r" (fpscr) : "vfpcc", "memory");

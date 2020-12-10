@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020, Freescale Semiconductor, Inc.
+ * Copyright (c) 2020 [redacted]
  * All rights reserved.
  *
  *

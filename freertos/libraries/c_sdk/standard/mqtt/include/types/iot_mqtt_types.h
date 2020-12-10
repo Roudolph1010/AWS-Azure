@@ -1,6 +1,6 @@
 /*
  * FreeRTOS MQTT V2.1.1
- * Copyright (C) 2020 Amazon.com, Inc. or its affiliates.  All Rights Reserved.
+ * Copyright (c) 2020 [redacted]
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of
  * this software and associated documentation files (the "Software"), to deal in
@@ -19,8 +19,8 @@
  * IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *
- * http://aws.amazon.com/freertos
- * http://www.FreeRTOS.org
+ * [redacted-url]
+ * [redacted-url]
  */
 
 /**
@@ -566,7 +566,7 @@ typedef struct IotMqttSubscription
  *
  * Passed as an argument to @ref mqtt_function_connect. Most members of this struct
  * correspond to the content of an [MQTT CONNECT packet.]
- * (http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/csprd02/mqtt-v3.1.1-csprd02.html#_Toc385349764)
+ * ([redacted-url])
  *
  * @initializer{IotMqttConnectInfo_t,IOT_MQTT_CONNECT_INFO_INITIALIZER}
  *
@@ -579,7 +579,7 @@ typedef struct IotMqttConnectInfo
      * @brief Specifies if this MQTT connection is to an AWS IoT MQTT server.
      *
      * The AWS IoT MQTT broker [differs somewhat from the MQTT specification.]
-     * (https://docs.aws.amazon.com/iot/latest/developerguide/mqtt.html)
+     * ([redacted-url])
      * When this member is `true`, the MQTT library will accommodate these
      * differences. This setting should be `false` when communicating with a
      * fully-compliant MQTT broker.
